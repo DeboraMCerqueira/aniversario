@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#230c19">
+<meta name="description" content="Emilissa, uma surpresa de aniversário com todo o amor do mundo. Da sua esposa para sempre, Déborrah Cerqueira.">
+<title>Emilissa, com todo o meu amor ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambience" aria-hidden="true"><div class="glow one"></div><div class="glow two"></div><div class="stars"></div></div>
+<canvas id="fireworks" aria-hidden="true"></canvas>
+<div class="smoke smoke-left" aria-hidden="true"></div><div class="smoke smoke-right" aria-hidden="true"></div>
+<header><a class="monogram" href="./" aria-label="Recomeçar a surpresa">E <span>♡</span> D</a><span class="header-note">UM DIA SEU. UM AMOR NOSSO.</span><button class="quiet" id="effects" aria-pressed="true">Efeitos ligados</button></header>
+<main>
+<section id="letter" class="scene active" aria-labelledby="letter-title">
+<div class="eyebrow"><span></span> HOJE, O MUNDO É TODO SEU <span></span></div>
+<div class="letter-wrap">
+<p class="pretitle" id="letter-title">Feliz aniversário,</p>
+<h1><span id="name"></span><span class="cursor" aria-hidden="true"></span></h1>
+<div class="dedication"><p id="love"></p><p id="wife"></p><p id="signature" class="signature"></p></div>
+</div>
+<div class="letter-bottom"><span class="tiny-heart">♡</span><p>Preparei um pequeno universo de amor para você.</p><button id="continue" class="primary">Descobrir sua surpresa <span>♡</span></button><p class="hint" id="letter-hint">Deixe o carinho chegar, letra por letra.</p></div>
+</section>
+<section id="announcement" class="scene" aria-labelledby="announcement-title" hidden>
+<p class="eyebrow">O AMOR SE MULTIPLICA</p><span class="big-heart">♡</span>
+<h2 id="announcement-title">Tem mais gente<br>querendo celebrar <em>você.</em></h2>
+<p class="body-copy">Algumas pessoas especiais vieram deixar<br>um pouquinho de amor no seu dia.</p>
+<button class="primary" id="watch">Receber esse carinho <span>♡</span></button>
+</section>
+<section id="messages" class="scene" aria-labelledby="video-title" hidden>
+<div class="video-heading"><p class="eyebrow">CARINHO EM FORMA DE MENSAGEM</p><h2 id="video-title">Você é muito <em>amada.</em></h2><p class="body-copy">Três mensagens. Um dia inteiro de amor.</p></div>
+<div class="cinema"><div class="video-top"><span id="video-label">PRIMEIRA MENSAGEM</span><span class="love-label">FEITO DE CARINHO ♡</span></div><div class="screen"><video id="video" controls playsinline preload="metadata"></video><button id="play" class="play-overlay"><span class="play-icon">▷</span><span id="play-label">Toque para assistir</span></button></div></div>
+<div class="video-footer"><div class="steps" aria-label="Mensagens de aniversário"><button data-video="0" class="selected" aria-label="Primeiro vídeo" aria-current="step"></button><button data-video="1" aria-label="Segundo vídeo"></button><button data-video="2" aria-label="Terceiro vídeo"></button></div><button id="next" class="quiet">Próxima mensagem</button></div>
+<p class="hint" id="video-status" role="status">Um vídeo de cada vez, para aproveitar cada palavra.</p>
+</section>
+<section id="final" class="scene" aria-labelledby="final-title" hidden>
+<p class="eyebrow">DE MIM, PARA VOCÊ. PARA SEMPRE.</p><div class="final-heart">♡</div>
+<h2 id="final-title">Eu te amo.</h2><p class="final-birthday">E feliz aniversário,<br>com todo o meu amor.</p>
+<div class="fine-line"></div><p class="final-wish">Quero que se sinta a mulher<br>mais amada do mundo,<br><em>minha diretora!</em></p>
+<p class="forever">Sua esposa pra sempre,</p><p class="signature">Déborrah Cerqueira</p>
+<button id="replay" class="quiet replay">Viver essa surpresa de novo ♡</button>
+</section>
+</main>
+<footer><span>PARA EMILISSA</span><span>COM TODO O AMOR DO MUNDO <b>♡</b></span></footer>
+<script src="app.js"></script>
+</body></html>
